@@ -1,3 +1,12 @@
 build
 mx.scratch
 !.settings
+
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/extensions.json
+
+Thumbs.db
+.DS_Store
